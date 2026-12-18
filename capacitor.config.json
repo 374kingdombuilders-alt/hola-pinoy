@@ -1,0 +1,14 @@
+{
+  "appId": "com.holapinoy.app",
+  "appName": "Hola Pinoy",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#EEF2FF"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

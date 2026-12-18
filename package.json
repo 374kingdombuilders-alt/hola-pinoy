@@ -1,0 +1,23 @@
+{
+  "name": "hola-pinoy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn Spanish the Filipino way - a mobile language-learning app",
+  "scripts": {
+    "serve": "npx --yes http-server www -p 8080 -c-1",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "postinstall": "node scripts/copy-vendor.mjs",
+    "icons": "python scripts/make_icons.py && npx capacitor-assets generate --android"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.0",
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}
